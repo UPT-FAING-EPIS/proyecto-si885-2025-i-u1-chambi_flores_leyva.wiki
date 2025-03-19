@@ -18,7 +18,7 @@ En la Escuela Profesional de Ingeniería de Sistemas, los proyectos académicos 
 
 ## 📌 **¿Qué encontrarás en esta Wiki?**
 
-- 📖 **[Índice](#índice)** - Mapa general de la documentación.
+- 📖 **[Índice](0.-INDICE)** - Mapa general de la documentación.
 - 📝 **[Introducción](1.-Introducción)** - Conceptos clave del proyecto.
 - 🔍 **[Vista General del Producto](4.-Vista-General-del-Producto)** - Objetivos y funcionalidades.
 - 📊 **[Estudio de Factibilidad](Estudio-de-Factibilidad)** - Análisis técnico y financiero.
