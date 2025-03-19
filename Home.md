@@ -21,6 +21,5 @@ En la Escuela Profesional de Ingeniería de Sistemas, los proyectos académicos 
 - 📖 **[Índice](0.-INDICE)** - Mapa general de la documentación.
 - 📝 **[Introducción](1.-Introducción)** - Conceptos clave del proyecto.
 - 🔍 **[Vista General del Producto](4.-Vista-General-del-Producto)** - Objetivos y funcionalidades.
-- 📊 **[Estudio de Factibilidad](Estudio-de-Factibilidad)** - Análisis técnico y financiero.
-- 🛠️ **[Repositorio](Repositorio)** - Enlace al código fuente.
-- 📖 **[Documentación](#documentación-del-proyecto)** - Wiki del proyecto.
+- 🛠️ [Repositorio](https://github.com/UPT-FAING-EPIS/proyecto-si885-2025-i-u1-chambi_flores_leyva.git) - Enlace al código fuente del proyecto.
+- 📖 [Documentación](https://github.com/UPT-FAING-EPIS/proyecto-si885-2025-i-u1-chambi_flores_leyva/wiki) - Wiki del proyecto.
