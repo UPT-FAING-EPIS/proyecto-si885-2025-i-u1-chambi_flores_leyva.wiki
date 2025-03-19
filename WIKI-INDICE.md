@@ -1,6 +1,6 @@
 # Índice General
 
-1. [Introducción](#1. Introducción)  
+1. [Introducción](#introduccion)  
    1.1. [Propósito](#proposito)  
    1.2. [Alcance](#alcance)  
    1.3. [Definiciones, Siglas y Abreviaturas](#definiciones-siglas-y-abreviaturas)  
