@@ -15,6 +15,11 @@
 En la Escuela Profesional de Ingeniería de Sistemas, los proyectos académicos en GitHub carecen de una estructura organizada, documentación adecuada y buenas prácticas de gestión, lo que dificulta su seguimiento y colaboración.
 
 ---
+## 📚 **ROADMAP DEL PROYECTO**
+
+![ROADMAP](https://github.com/user-attachments/assets/2e800544-5ff3-488b-96db-cbe578dcf090)
+
+---
 
 ## 📌 **¿Qué encontrarás en esta Wiki?**
 - 📖 **[Índice FD01](0.-INDICE-FD01)** - Mapa general de la documentación FD01.
