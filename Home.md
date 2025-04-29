@@ -17,7 +17,7 @@ En la Escuela Profesional de Ingeniería de Sistemas, los proyectos académicos 
 ---
 ## 📚 **ROADMAP DEL PROYECTO**
 
-![ROADMAP](https://github.com/user-attachments/assets/2e800544-5ff3-488b-96db-cbe578dcf090)
+![ROADMAP](https://github.com/user-attachments/assets/b253c356-411f-4b39-8ec6-5bf77b141ef8)
 
 ---
 
