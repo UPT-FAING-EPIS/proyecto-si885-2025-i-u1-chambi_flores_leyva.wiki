@@ -6,7 +6,7 @@
 
 ---
 
-# 🚀 Proyecto: Aplicación de Monitoreo de Repositorios Académicos en GitHub: Tendencias en Desarrollo y Gestión de Proyectos de los Estudiantes en la Facultad de Ingeniería de Sistemas
+# 🚀 Proyecto: Dashboard de Monitoreo para Repositorios Académicos en GitHub: Tendencias en Desarrollo y Gestión de Proyectos de los Estudiantes en la Facultad de Ingeniería de Sistemas
 
 ---
 
